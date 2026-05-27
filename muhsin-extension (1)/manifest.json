@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Muhsin AI",
+  "version": "1.0",
+  "description": "Simple AI assistant",
+  "permissions": ["tabs"],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {}
+}
